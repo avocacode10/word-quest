@@ -334,12 +334,72 @@ lesson:"שיעור",school:"בית ספר",England:"אנגליה",Italy:"איט�
 say:"להגיד",stay:"להישאר",sing:"לשיר",guitar:"גיטרה",drums:"תופים",pizza:"פיצה",long:"ארוך",story:"סיפור",
 catch:"לתפוס",sick:"חולה",gold:"זהב",ball:"כדור"};
 
+/* ---------- Level 3: Unit 1 test practice (47 words). write:true = orange on the sheet, practised as spelling too ---------- */
+const WORDS_L3=[
+/* תחביבים */
+{en:"song",write:true,he:"שיר",alt:["שיר","שירים"],cat:"תחביבים",emo:"🎵",clue:"שרים אותו, יש לו מילים ומנגינה",near:["guitar","piano","hobby"],tip:"song = שיר, sing = לשיר. איות: s-o-n-g, ארבע אותיות, נגמר ב-ng.",ex:"We sing a song.",exHe:"אנחנו שרים שיר."},
+{en:"piano",write:true,he:"פסנתר",alt:["פסנתר"],cat:"תחביבים",emo:"🎹",clue:"כלי נגינה עם קלידים שחורים ולבנים",near:["guitar","song","play"],tip:"piano נשמע ״פיאנו״. איות: p-i-a-n-o, כמו שזה נשמע.",ex:"She plays the piano.",exHe:"היא מנגנת בפסנתר."},
+{en:"goal",he:"שער",alt:["שער","גול","שערים"],cat:"תחביבים",emo:"🥅",clue:"בכדורגל, לשם בועטים את הכדור",near:["kick","ball","trip"],tip:"goal = שער בכדורגל. כשמבקיעים צועקים ״גול!״, וזאת אותה מילה.",ex:"The ball is in the goal!",exHe:"הכדור בשער!"},
+{en:"kick",he:"לבעוט",alt:["לבעוט","בועט","בועטת","בעט","בעטה"],cat:"תחביבים",emo:"🦵",clue:"מה שהרגל עושה לכדור",near:["throw","goal","play"],tip:"kick נשמע ״קיק״, כמו הצליל של רגל שפוגשת בכדור.",ex:"He kicks the ball.",exHe:"הוא בועט בכדור."},
+{en:"hobby",he:"תחביב",alt:["תחביב","תחביבים"],cat:"תחביבים",emo:"🎨",clue:"משהו שאוהבים לעשות בזמן הפנוי",near:["happy","subject","song"],tip:"hobby = תחביב: ציור, ריקוד, כדורגל… זהירות: happy (שמח) נראית דומה.",ex:"My hobby is reading.",exHe:"התחביב שלי הוא קריאה."},
+{en:"play",he:"לנגן / לשחק",alt:["לנגן","לשחק","מנגן","מנגנת","משחק","משחקת","לנגן / לשחק","לנגן/לשחק"],cat:"תחביבים",emo:"🎸",clue:"מה עושים עם גיטרה, ומה עושים בכדורגל",near:["say","study","give"],tip:"play = לנגן וגם לשחק! play the piano = לנגן בפסנתר, play football = לשחק כדורגל.",ex:"We play football.",exHe:"אנחנו משחקים כדורגל."},
+{en:"guitar",he:"גיטרה",alt:["גיטרה","גיטרות"],cat:"תחביבים",emo:"🎸",clue:"כלי נגינה עם מיתרים",near:["piano","drums","song"],tip:"guitar נשמע ״גיטאר״. ה-u שקטה: g-u-i-t-a-r.",ex:"I play the guitar.",exHe:"אני מנגן בגיטרה."},
+{en:"trip",write:true,he:"טיול",alt:["טיול","טיולים","נסיעה"],cat:"תחביבים",emo:"🎒",clue:"יוצאים אליו עם תיק ומים, למשל עם הכיתה",near:["hobby","date","building"],tip:"school trip = טיול שנתי. איות: t-r-i-p, ארבע אותיות.",ex:"We go on a trip.",exHe:"אנחנו יוצאים לטיול."},
+/* בית ובית ספר */
+{en:"classroom",he:"כיתה",alt:["כיתה","כתה","כיתת לימוד"],cat:"בית ובית ספר",emo:"🏫",clue:"החדר שבו לומדים עם המורה",near:["bathroom","dining room","student"],tip:"class + room (חדר) = החדר של הכיתה.",ex:"Our classroom is big.",exHe:"הכיתה שלנו גדולה."},
+{en:"student",he:"תלמיד",alt:["תלמיד","תלמידה","תלמידים","סטודנט","סטודנטית"],cat:"בית ובית ספר",emo:"🧑‍🎓",clue:"מי שלומד בבית ספר",near:["study","teach","subject"],tip:"student נשמע כמו ״סטודנט״, וזה כל מי שלומד. study = ללמוד.",ex:"I am a student.",exHe:"אני תלמיד."},
+{en:"subject",he:"מקצוע לימוד",alt:["מקצוע לימוד","מקצוע","מקצועות","מקצוע לימודי","נושא"],cat:"בית ובית ספר",emo:"📚",clue:"אנגלית, חשבון ומדעים הם…",near:["student","hobby","classroom"],tip:"subject = מקצוע בבית הספר. What is your favorite subject? = מה המקצוע האהוב עליך?",ex:"English is my favorite subject.",exHe:"אנגלית היא המקצוע האהוב עליי."},
+{en:"dining room",he:"חדר אוכל",alt:["חדר אוכל","פינת אוכל","פינת האוכל","חדר האוכל"],cat:"בית ובית ספר",emo:"🍽️",clue:"החדר שבו אוכלים ארוחות",near:["bathroom","classroom","flat"],tip:"dining = סעודה, room = חדר. ביחד: חדר אוכל.",ex:"We eat in the dining room.",exHe:"אנחנו אוכלים בחדר האוכל."},
+{en:"bathroom",he:"חדר אמבטיה",alt:["חדר אמבטיה","חדר רחצה","אמבטיה","מקלחת"],cat:"בית ובית ספר",emo:"🛁",clue:"החדר שבו מתקלחים",near:["toilet","dining room","classroom"],tip:"bath = אמבטיה, room = חדר. ביחד: חדר אמבטיה.",ex:"The bathroom is clean.",exHe:"חדר האמבטיה נקי."},
+{en:"toilet",he:"שירותים / אסלה",alt:["שירותים","אסלה","בית שימוש","שירותים / אסלה","שירותים/אסלה"],cat:"בית ובית ספר",emo:"🚽",clue:"הולכים אליו כשצריך, ואחר כך שוטפים ידיים",near:["bathroom","sofa","building"],tip:"toilet נשמע ״טוֹילֶט״. Where is the toilet? = איפה השירותים?",ex:"Where is the toilet?",exHe:"איפה השירותים?"},
+{en:"sofa",write:true,he:"ספה",alt:["ספה","ספות"],cat:"בית ובית ספר",emo:"🛋️",clue:"יושבים עליה בסלון מול הטלוויזיה",near:["toilet","flat","candy"],tip:"sofa נשמע כמו ״ספה״ בעברית! איות: s-o-f-a, עם f ולא ph.",ex:"The cat is on the sofa.",exHe:"החתול על הספה."},
+{en:"flat",he:"דירה / שטוח",alt:["דירה","שטוח","שטוחה","דירות","דירה / שטוח","דירה/שטוח"],cat:"בית ובית ספר",emo:"🏢",clue:"בית בתוך בניין, וגם ההפך של מלא בליטות",near:["building","sofa","far"],tip:"flat זה גם דירה (בבריטניה) וגם שטוח, כמו צמיג מפונצ׳ר שנהיה שטוח.",ex:"We live in a flat.",exHe:"אנחנו גרים בדירה."},
+{en:"building",he:"בניין",alt:["בניין","בנין","בניינים","מבנה"],cat:"בית ובית ספר",emo:"🏬",clue:"יש בו הרבה קומות ודירות",near:["flat","classroom","outside"],tip:"build = לבנות. building = מה שבנו: בניין.",ex:"The building is tall.",exHe:"הבניין גבוה."},
+/* אוכל וזמן */
+{en:"candy",he:"ממתק",alt:["ממתק","ממתקים","סוכריה","סוכרייה","סוכריות"],cat:"אוכל וזמן",emo:"🍬",clue:"דבר מתוק שקונים בקיוסק",near:["sweet","flour","sofa"],tip:"candy = ממתק. זהירות: sweet זה מתוק (תיאור), candy זה הממתק עצמו.",ex:"I like candy.",exHe:"אני אוהב ממתקים."},
+{en:"sweet",he:"מתוק",alt:["מתוק","מתוקה","מתוקים"],cat:"אוכל וזמן",emo:"🍯",clue:"הטעם של דבש וסוכר",near:["candy","special","same"],tip:"sweet = מתוק. שתי e באמצע, כמו שתי סוכריות: s-w-e-e-t.",ex:"The cake is sweet.",exHe:"העוגה מתוקה."},
+{en:"flour",he:"קמח",alt:["קמח"],cat:"אוכל וזמן",emo:"🌾",clue:"אבקה לבנה שאופים ממנה לחם ועוגות",near:["flower","candy","four"],tip:"flour (קמח) נשמע בדיוק כמו flower (פרח), אבל נכתב עם ou.",ex:"We need flour for the cake.",exHe:"אנחנו צריכים קמח לעוגה."},
+{en:"July",he:"יולי",alt:["יולי","חודש יולי"],cat:"אוכל וזמן",emo:"☀️",clue:"חודש בקיץ, באמצע החופש הגדול",near:["June","date","age"],tip:"July נכתב תמיד באות גדולה, כמו כל שמות החודשים. נשמע ״ג׳וּלַיי״.",ex:"My birthday is in July.",exHe:"יום ההולדת שלי ביולי."},
+{en:"date",write:true,he:"תאריך",alt:["תאריך","תאריכים","דייט","פגישה"],cat:"אוכל וזמן",emo:"📅",clue:"היום והחודש, למשל 5 ביולי",near:["age","July","then"],tip:"What's the date today? = מה התאריך היום? איות: d-a-t-e, ה-e בסוף שקטה.",ex:"What is the date today?",exHe:"מה התאריך היום?"},
+{en:"age",he:"גיל",alt:["גיל","גילאים"],cat:"אוכל וזמן",emo:"🎂",clue:"כמה שנים חיית",near:["date","forty","same"],tip:"age = גיל. What is your age? = בן כמה אתה? או בת כמה את?",ex:"My age is ten.",exHe:"הגיל שלי הוא עשר."},
+{en:"forty",write:true,he:"40",alt:["40","ארבעים"],cat:"אוכל וזמן",emo:"🔢",clue:"four (4) + ty = עשרות",near:["fourteen","four","fifty"],tip:"זהירות: forty נכתב בלי u! four עם u, אבל forty בלי: f-o-r-t-y.",ex:"My dad is forty.",exHe:"אבא שלי בן ארבעים."},
+{en:"soon",write:true,he:"בקרוב",alt:["בקרוב","עוד מעט","תכף"],cat:"אוכל וזמן",emo:"⏳",clue:"עוד מעט, לא עכשיו אבל לא הרבה זמן",near:["then","now","wait"],tip:"See you soon = נתראה בקרוב. איות: s-o-o-n, שתי o כמו שתי עיניים שמחכות.",ex:"See you soon!",exHe:"נתראה בקרוב!"},
+{en:"then",write:true,he:"אז",alt:["אז","ואז","אחר כך","אח״כ","אחכ"],cat:"אוכל וזמן",emo:"➡️",clue:"מה קורה אחרי זה",near:["soon","than","them"],tip:"then = אז, ואחר כך. איות: t-h-e-n. זהירות: than (מאשר) ו-them (אותם) דומות.",ex:"I eat, then I play.",exHe:"אני אוכל, ואז אני משחק."},
+/* פעלים */
+{en:"wait",write:true,he:"לחכות",alt:["לחכות","מחכה","חכה","חכי","תחכה","תחכי","להמתין"],cat:"פעלים",emo:"⏱️",clue:"לעמוד ולא לזוז עד שמשהו קורה",near:["give","soon","study"],tip:"Wait for me! = חכו לי! איות: w-a-i-t, עם ai באמצע.",ex:"Wait for me!",exHe:"חכה לי!"},
+{en:"like",write:true,he:"לאהוב / כמו",alt:["לאהוב","אוהב","אוהבת","כמו","לחבב","מחבב","לאהוב / כמו","לאהוב/כמו"],cat:"פעלים",emo:"👍",clue:"מה שמרגישים כלפי משהו טעים או כיפי",near:["give","same","do"],tip:"like = לאהוב (I like pizza) וגם כמו (like a bird). איות: l-i-k-e, ה-e בסוף שקטה.",ex:"I like pizza.",exHe:"אני אוהב פיצה."},
+{en:"do",write:true,he:"לעשות",alt:["לעשות","עושה","תעשה","תעשי","עשה"],cat:"פעלים",emo:"🛠️",clue:"מה עושים עם שיעורי בית",near:["give","like","throw"],tip:"do your homework = תעשו שיעורי בית. איות: d-o, רק שתי אותיות!",ex:"I do my homework.",exHe:"אני עושה את שיעורי הבית."},
+{en:"study",he:"ללמוד",alt:["ללמוד","לומד","לומדת","לומדים","תלמד","תלמדי"],cat:"פעלים",emo:"📖",clue:"מה עושים לפני מבחן",near:["teach","student","play"],tip:"study = ללמוד, student = מי שלומד, teach = ללמד.",ex:"I study for the test.",exHe:"אני לומד למבחן."},
+{en:"teach",he:"ללמד",alt:["ללמד","מלמד","מלמדת","מלמדים"],cat:"פעלים",emo:"🧑‍🏫",clue:"מה שהמורה עושה",near:["study","student","give"],tip:"teach = ללמד. מוסיפים er ומקבלים teacher, מי שמלמד.",ex:"She teaches English.",exHe:"היא מלמדת אנגלית."},
+{en:"give",he:"לתת",alt:["לתת","נותן","נותנת","תן","תני","תתן","תתני"],cat:"פעלים",emo:"🎁",clue:"להעביר משהו מהיד שלי ליד של מישהו אחר",near:["throw","like","wait"],tip:"Give me the ball = תן לי את הכדור. ה-e בסוף שקטה: ״גִיב״.",ex:"Give me the ball, please.",exHe:"תן לי את הכדור, בבקשה."},
+{en:"throw",he:"לזרוק",alt:["לזרוק","זורק","זורקת","זרוק","תזרוק","תזרקי"],cat:"פעלים",emo:"🤾",clue:"מה עושים עם כדור כדי שיעוף באוויר",near:["kick","give","teach"],tip:"throw נשמע ״ת׳רוֹ״. throw the ball = לזרוק את הכדור, kick the ball = לבעוט בו.",ex:"Throw the ball to me!",exHe:"תזרוק לי את הכדור!"},
+/* מילים שימושיות */
+{en:"far",write:true,he:"רחוק",alt:["רחוק","רחוקה","רחוקים","רחוקות"],cat:"מילים שימושיות",emo:"🗺️",clue:"ההפך של קרוב",near:["near","outside","flat"],tip:"far = רחוק, וההפך near = קרוב. איות: f-a-r, שלוש אותיות.",ex:"My school is far.",exHe:"בית הספר שלי רחוק."},
+{en:"a lot of",he:"הרבה",alt:["הרבה"],cat:"מילים שימושיות",emo:"🍬",clue:"ההפך של קצת",near:["also","every","other"],tip:"a lot of = הרבה. שלוש מילים שבאות יחד: a lot of friends = הרבה חברים.",ex:"I have a lot of friends.",exHe:"יש לי הרבה חברים."},
+{en:"also",he:"גם",alt:["גם"],cat:"מילים שימושיות",emo:"➕",clue:"מוסיפים אותה כשעוד משהו נכון",near:["always","about","a lot of"],tip:"also = גם. זהירות: always (תמיד) נראית דומה, אבל היא מילה אחרת.",ex:"Dan likes pizza. He also likes pasta.",exHe:"דן אוהב פיצה. הוא גם אוהב פסטה."},
+{en:"Israel",he:"ישראל",alt:["ישראל","מדינת ישראל"],cat:"מילים שימושיות",emo:"🇮🇱",clue:"המדינה שלנו",near:["England","Italy","outside"],tip:"Israel = ישראל. שם של מדינה תמיד מתחיל באות גדולה: I.",ex:"We live in Israel.",exHe:"אנחנו גרים בישראל."},
+{en:"about",he:"על / בערך",alt:["על","בערך","אודות","על / בערך","על/בערך"],cat:"מילים שימושיות",emo:"💭",clue:"הספר הזה מדבר ___ כלבים",near:["also","outside","every"],tip:"about = על (a book about cats = ספר על חתולים) וגם בערך (about ten = בערך עשר).",ex:"This book is about dogs.",exHe:"הספר הזה הוא על כלבים."},
+{en:"every",he:"כל",alt:["כל","כל אחד","כל יום"],cat:"מילים שימושיות",emo:"🔁",clue:"___ יום אני הולך לבית הספר",near:["everyone","other","their"],tip:"every day = כל יום. every + one = everyone, כולם.",ex:"I play every day.",exHe:"אני משחק כל יום."},
+{en:"everyone",he:"כולם",alt:["כולם","כל אחד","כולן"],cat:"מילים שימושיות",emo:"👨‍👩‍👧‍👦",clue:"כל האנשים, בלי יוצא מן הכלל",near:["every","their","her"],tip:"every (כל) + one (אחד) = everyone, כולם. Hello everyone! = שלום לכולם!",ex:"Hello, everyone!",exHe:"שלום לכולם!"},
+{en:"special",he:"מיוחד",alt:["מיוחד","מיוחדת","מיוחדים"],cat:"מילים שימושיות",emo:"✨",clue:"לא רגיל, שונה מכל השאר",near:["same","sweet","ready"],tip:"special נשמע ״ספֶּשֶל״. ה-c נשמעת כמו ״ש״: s-p-e-c-i-a-l.",ex:"Today is a special day.",exHe:"היום הוא יום מיוחד."},
+{en:"same",he:"אותו דבר / זהה",alt:["אותו דבר","זהה","זהים","אותו","אותה","אותו דבר / זהה","אותו דבר/זהה"],cat:"מילים שימושיות",emo:"👯",clue:"בדיוק כמו, בלי שום הבדל",near:["other","special","ready"],tip:"same = אותו דבר, ההפך של other (אחר). We are the same age = אנחנו באותו גיל.",ex:"We have the same bag.",exHe:"יש לנו אותו תיק."},
+{en:"other",he:"אחר",alt:["אחר","אחרת","אחרים","אחרות"],cat:"מילים שימושיות",emo:"🔀",clue:"לא זה, אלא השני",near:["same","their","every"],tip:"other = אחר, ההפך של same. the other boy = הילד השני.",ex:"Where is the other shoe?",exHe:"איפה הנעל השנייה?"},
+{en:"their",he:"שלהם",alt:["שלהם","שלהן"],cat:"מילים שימושיות",emo:"🏠",clue:"של הם, של כמה אנשים",near:["her","everyone","other"],tip:"their = שלהם. זהירות: there (שם) נשמעת בדיוק אותו דבר.",ex:"This is their house.",exHe:"זה הבית שלהם."},
+{en:"her",he:"שלה / אותה",alt:["שלה","אותה","לה","שלה / אותה","שלה/אותה"],cat:"מילים שימושיות",emo:"👧",clue:"של היא, או אותה",near:["their","everyone","ready"],tip:"her = שלה (her bag = התיק שלה) וגם אותה (I see her = אני רואה אותה).",ex:"This is her bag.",exHe:"זה התיק שלה."},
+{en:"outside",he:"בחוץ",alt:["בחוץ","החוצה","מחוץ","בחוץ / החוצה"],cat:"מילים שימושיות",emo:"🌳",clue:"ההפך של בפנים",near:["inside","far","about"],tip:"out + side = בצד של החוץ. ההפך: inside = בפנים.",ex:"Let's play outside.",exHe:"בואו נשחק בחוץ."},
+{en:"ready",he:"מוכן",alt:["מוכן","מוכנה","מוכנים","מוכנות"],cat:"מילים שימושיות",emo:"✅",clue:"כשהכל מסודר ואפשר להתחיל",near:["special","same","sweet"],tip:"Are you ready? = אתה מוכן? את מוכנה? נשמע ״רֶדִי״.",ex:"Are you ready?",exHe:"אתם מוכנים?"}
+];
+// look-alikes that are not in Level 3 (used only as wrong options)
+const EXTRA_L3={ball:"כדור",happy:"שמח",say:"להגיד",drums:"תופים",flower:"פרח",four:"4",fourteen:"14",fifty:"50",
+June:"יוני",now:"עכשיו",than:"מאשר",them:"אותם",near:"קרוב",always:"תמיד",England:"אנגליה",Italy:"איטליה",inside:"בפנים"};
+
 /* ---------- levels ----------
    To add a level: append {id, name, title, emoji, audio:"audio/L2/", words:[...same shape as WORDS_DATA...], extra:{...}}
    Audio for a level lives in its own folder: w<i>.mp3 / ws<i>.mp3 (word, normal/slow), s<i>.mp3 / ss<i>.mp3 (sentence). */
 const LEVELS=[
   {id:1,name:"שלב 1",title:"Our World",emoji:"🌍",audio:"audio/",words:WORDS_DATA,extra:EXTRA},
-  {id:2,name:"שלב 2",title:"Hobbies",emoji:"🎹",audio:"audio/L2/",words:WORDS_L2,extra:EXTRA_L2}
+  {id:2,name:"שלב 2",title:"Hobbies",emoji:"🎹",audio:"audio/L2/",words:WORDS_L2,extra:EXTRA_L2},
+  {id:3,name:"שלב 3",title:"Unit 1 Test",emoji:"📝",audio:"audio/L3/",words:WORDS_L3,extra:EXTRA_L3,write:true}
 ];
 
 const ROUND=15;
@@ -476,7 +536,10 @@ function loop(){
 function banner(t){const b=document.createElement("div");b.className="banner";b.innerHTML=`<span>${t}</span>`;document.body.appendChild(b);setTimeout(()=>b.remove(),1700)}
 
 /* ---------- picking words ---------- */
-function pool(){return WORDS.filter(w=>LP.cats.includes(w.cat))}
+function pool(){const p=WORDS.filter(w=>LP.cats.includes(w.cat));
+  // levels with marked words (write:true): the spelling mode practises only those
+  if(L.write&&S.mode==="spell"){const s=p.filter(w=>w.write);return s.length?s:WORDS.filter(w=>w.write)}
+  return p}
 /* Word groups: new → learning (0-1) → reviewing (2-3) → known (4) → retired (known + 2 clean spot checks) */
 function group(w){const st=stOf(w);if(!st||!st.seen)return"new";if(st.ret)return"retired";
   return st.box>=4?"known":st.box>=2?"review":"learn"}
@@ -596,7 +659,7 @@ const MODE_ICON={
   spell:svg('<path d="M4 20l1.2-4.2L16 5l3 3L8.2 18.8z"/><path d="M13.8 7.2l3 3"/>'),
   ear:svg('<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.6"/>')
 };
-const CAT_EMO={"צבעים":"🎨","אנשים":"👨‍👩‍👧","פעלים":"🏃","תארים":"⚖️","מספרים":"🔢","כינויי גוף":"🙋","תחביבים":"🎸","מילים שימושיות":"🧩"};
+const CAT_EMO={"צבעים":"🎨","אנשים":"👨‍👩‍👧","פעלים":"🏃","תארים":"⚖️","מספרים":"🔢","כינויי גוף":"🙋","תחביבים":"🎸","מילים שימושיות":"🧩","בית ובית ספר":"🏠","אוכל וזמן":"🍬"};
 const LIST_IC=svg('<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2" fill="currentColor"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor"/><circle cx="4.5" cy="18" r="1.2" fill="currentColor"/>');
 
 const PEN=svg('<path d="M4 20l1.2-4.2L16 5l3 3L8.2 18.8z"/><path d="M13.8 7.2l3 3"/>');
@@ -630,7 +693,7 @@ function home(){
   </section>
   <section class="panel">
     <h2 class="sec">איך משחקים?</h2>
-    <div class="modes">${Object.entries(MODES).map(([k,[t,s]])=>`<button class="mode tac m-${k}" data-mode="${k}" aria-pressed="${S.mode===k}"><span class="tile">${MODE_ICON[k]}</span><span class="mt"><b>${t}</b><small>${s}</small></span></button>`).join("")}</div>
+    <div class="modes">${Object.entries(MODES).map(([k,[t,s]])=>`<button class="mode tac m-${k}" data-mode="${k}" aria-pressed="${S.mode===k}"><span class="tile">${MODE_ICON[k]}</span><span class="mt"><b>${t}</b><small>${k==="spell"&&L.write?"המילים המסומנות ✏️":s}</small></span></button>`).join("")}</div>
     <h2 class="sec">אילו מילים?</h2>
     <div class="chips">${CATS.map(c=>`<button class="chip tac" data-cat="${c}" aria-pressed="${LP.cats.includes(c)}"><span>${CAT_EMO[c]||""}</span>${c}<small>${WORDS.filter(w=>w.cat===c).length}</small></button>`).join("")}</div>
   </section>
@@ -724,8 +787,12 @@ function next(){
   const w=G.deck[G.n].w;G.n++;
   let dir=S.mode;
   if(dir==="mix"){const b=ws(w.id).box;
-    const pool=b>=2?["heType","spell","heType","e2h","ear"]:b>=1?["e2h","h2e","heType","ear"]:["e2h","h2e"];
+    let pool=b>=2?["heType","spell","heType","e2h","ear"]:b>=1?["e2h","h2e","heType","ear"]:["e2h","h2e"];
+    // write levels: marked words get spelling often; the rest are never spelled
+    if(L.write)pool=w.write?(b>=2?["spell","spell","heType","e2h","ear"]:b>=1?["spell","h2e","e2h","ear"]:["e2h","h2e"])
+      :pool.map(d=>d==="spell"?"heType":d);
     dir=pool[Math.floor(Math.random()*pool.length)]}
+  else if(dir==="spell"&&L.write&&!w.write)dir="h2e";
   G.cur={w,dir,hints:0,done:false,opts:["e2h","h2e","ear"].includes(dir)?options(w):null};
   preload(w);
   draw();
@@ -819,7 +886,7 @@ function result(r,typed,chosen){
     else if(r==="close"){st.due=R+GAP[st.box]}     // nearly right spelling: keep level
     else{
       if(st.box>=4){st.ok=(st.ok||0)+1;if(st.ok>=2)st.ret=1}   // clean spot checks → retire
-      else if(st.box<3||typing||S.mode!=="mix")st.box++;       // in mixed mode, "known" needs a typed answer
+      else if(L.write&&c.w.write&&st.box>=2?c.dir==="spell":(st.box<3||typing||S.mode!=="mix"))st.box++;   // "known" needs a typed answer; marked words need spelling
       st.due=R+(st.ret?RETIRE_GAP:GAP[st.box])}
     card.classList.add("pop");card.insertAdjacentHTML("beforeend",`<div class="float">+${pts}</div>`);
     sGood();
@@ -902,9 +969,9 @@ function board(){
 
 function listView(){
   app.innerHTML=`<div class="toprow"><h1>כל המילים</h1><button class="iconbtn tac" id="bk">→ חזרה</button></div>
-  <p class="sub">${esc(L.name)} · ${esc(L.title)}. לחיצה על 🔈 משמיעה את המילה. הנקודות מראות כמה טוב ${g("את יודעת","אתה יודע")} כל מילה.</p>
+  <p class="sub">${esc(L.name)} · ${esc(L.title)}. לחיצה על 🔈 משמיעה את המילה. הנקודות מראות כמה טוב ${g("את יודעת","אתה יודע")} כל מילה.${L.write?" ✏️ = מילה שצריך לדעת לכתוב באנגלית.":""}</p>
   ${CATS.map(cat=>`<section class="panel"><div class="cat-h">${cat}</div><div class="list">${WORDS.filter(w=>w.cat===cat).map(w=>{const s=stOf(w)||{box:0,seen:0};
-    return `<div class="row"><button class="mini tac" data-say="${w.id}" aria-label="להשמיע">${SPK}</button><span class="en" style="flex:1">${esc(w.en)}</span><span style="flex:1">${esc(w.he)}</span><span class="dots ${s.seen&&s.box<3?"miss":""}">${[0,1,2,3].map(i=>`<i class="${i<s.box?"on":""}"></i>`).join("")}</span></div>`}).join("")}</div></section>`).join("")}
+    return `<div class="row"><button class="mini tac" data-say="${w.id}" aria-label="להשמיע">${SPK}</button><span class="en" style="flex:1">${esc(w.en)}${L.write&&w.write?` <span title="לכתוב באנגלית" aria-label="לכתוב באנגלית">✏️</span>`:""}</span><span style="flex:1">${esc(w.he)}</span><span class="dots ${s.seen&&s.box<3?"miss":""}">${[0,1,2,3].map(i=>`<i class="${i<s.box?"on":""}"></i>`).join("")}</span></div>`}).join("")}</div></section>`).join("")}
   <button class="btn ghost" id="reset">איפוס ההתקדמות ב${esc(L.name)}</button><div id="rc"></div>`;
   app.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>sayWord(WORDS[+b.dataset.say],b));
   $("#bk").onclick=home;
